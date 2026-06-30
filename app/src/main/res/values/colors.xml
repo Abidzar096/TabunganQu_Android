@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="brand_blue">#4A89C0</color>
+    <color name="bg_blue">#4A89C0</color>
+    <color name="card_blue">#4A89C0</color>
+    <color name="main_blue">#4A89C0</color>
+    <color name="brand_green">#34C759</color>
+    <color name="brand_orange">#FF9500</color>
+    <color name="light_gray">#F2F2F7</color>
+    <color name="text_black">#1A1A1A</color>
+    <color name="text_gray">#8E8E93</color>
+    <color name="input_bg">#F2F2F7</color>
+    <color name="button_blue">#5E72E4</color>
+    <color name="link_purple">#5856D6</color>
+    <color name="google_btn_bg">#F2F2F7</color>
+</resources>
